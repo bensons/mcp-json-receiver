@@ -1,0 +1,25 @@
+{
+  "name": "mcp-json-receiver",
+  "version": "1.0.0",
+  "description": "HTTPS server that receives JSON and provides it to MCP clients",
+  "main": "https-server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node https-server.js",
+    "start:https": "node https-server.js",
+    "start:mcp": "node mcp-server.js",
+    "dev": "node --watch https-server.js",
+    "dev:https": "node --watch https-server.js",
+    "dev:mcp": "node --watch mcp-server.js"
+  },
+  "keywords": [
+    "mcp",
+    "https",
+    "json"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  }
+}

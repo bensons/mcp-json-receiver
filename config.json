@@ -1,0 +1,16 @@
+{
+  "mcp": {
+    "serverName": "JSON Receiver MCP Server"
+  },
+  "https": {
+    "port": 8443,
+    "authToken": "your-secret-auth-token-here"
+  },
+  "logging": {
+    "logFilePath": "./messages.log"
+  },
+  "tls": {
+    "keyPath": "./certs/server.key",
+    "certPath": "./certs/server.cert"
+  }
+}
