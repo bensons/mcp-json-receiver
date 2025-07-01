@@ -1,0 +1,9 @@
+node_modules/
+messages.log
+messages.json
+messages.lock
+certs/
+.DS_Store
+.claude/
+.augment/
+CLAUDE.md
