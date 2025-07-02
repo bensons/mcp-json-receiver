@@ -7,7 +7,8 @@
     "authToken": "your-secret-auth-token-here"
   },
   "logging": {
-    "logFilePath": "./messages.log"
+    "logFilePath": "./messages.log",
+    "accessLogPath": "./access_log"
   },
   "tls": {
     "keyPath": "./certs/server.key",
