@@ -77,7 +77,7 @@ const httpsServer = https.createServer({
     originalEnd.call(this, chunk, encoding);
   };
 
-  if (req.method === 'PUT' && req.url === '/json') {
+  if ((req.method === 'PUT' || req.method === 'POST') && req.url === '/json') {
     if (!authHeader || authHeader !== `Bearer ${config.https.authToken}`) {
       res.writeHead(401, { 'Content-Type': 'application/json' });
       res.end(JSON.stringify({ error: 'Unauthorized' }));

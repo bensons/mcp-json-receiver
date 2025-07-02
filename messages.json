@@ -1,4 +1,21 @@
 {
-  "messages": [],
-  "resourceVersion": 0
+  "messages": [
+    {
+      "id": "1751414927029",
+      "timestamp": "2025-07-02T00:08:47.029Z",
+      "data": {
+        "method": "POST",
+        "test": "data"
+      }
+    },
+    {
+      "id": "1751414932331",
+      "timestamp": "2025-07-02T00:08:52.331Z",
+      "data": {
+        "method": "PUT",
+        "test": "data"
+      }
+    }
+  ],
+  "resourceVersion": 2
 }

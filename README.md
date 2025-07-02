@@ -1,6 +1,6 @@
 # JSON Receiver MCP Server
 
-A Node.js application with two separate servers: an HTTPS server that receives JSON via PUT requests and an MCP server that provides these messages to MCP clients via STDIO.
+A Node.js application with two separate servers: an HTTPS server that receives JSON via PUT or POST requests and an MCP server that provides these messages to MCP clients via STDIO.
 
 ## Features
 
@@ -29,7 +29,7 @@ Alternatively, you can provide your own certificates and update the paths in `co
 
 3. Configure the server by editing `config.json`:
    - `https.port`: HTTPS server port (default: 8443)
-   - `https.authToken`: Authentication token for PUT requests
+   - `https.authToken`: Authentication token for PUT/POST requests
    - `logging.logFilePath`: Path to the log file
 
 ## Usage
@@ -52,10 +52,17 @@ node mcp-server.js
 /full/path/to/mcp-server.js
 ```
 
-### Send JSON via HTTPS PUT
+### Send JSON via HTTPS PUT or POST
 
 ```bash
+# Using PUT
 curl -k -X PUT https://localhost:8443/json \
+  -H "Authorization: Bearer your-secret-auth-token-here" \
+  -H "Content-Type: application/json" \
+  -d '{"test": "data"}'
+
+# Using POST
+curl -k -X POST https://localhost:8443/json \
   -H "Authorization: Bearer your-secret-auth-token-here" \
   -H "Content-Type: application/json" \
   -d '{"test": "data"}'
